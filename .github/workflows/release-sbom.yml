@@ -125,7 +125,7 @@ jobs:
         board: [lite, alpha, omega]
     steps:
       - name: Download staged assets (${{ matrix.board }})
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: release-${{ matrix.board }}
           path: dist
