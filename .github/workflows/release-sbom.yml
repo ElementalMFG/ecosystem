@@ -144,7 +144,7 @@ jobs:
 
       # R3 (contract §9.2): keyless SBOM attestation — "SBOM signed by CI".
       - name: Attest SBOM (${{ matrix.board }})
-        uses: actions/attest-sbom@bd218ad0dbcb3e146bd073d1d9c6d78e08aa8a0b # v2.4.0
+        uses: actions/attest-sbom@c604332985a26aa8cf1bdc465b92731239ec6b9e # v4.1.0
         with:
           subject-path: ${{ steps.assets.outputs.bin }}
           sbom-path: ${{ steps.assets.outputs.sbom }}
